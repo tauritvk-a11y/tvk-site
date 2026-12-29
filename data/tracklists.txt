@@ -1,0 +1,315 @@
+# Tracklists for every mix. One block per mix.
+# "## " + the YouTube id starts a block. Then one line per track:
+# start time, a space, then "Artist - Title". Same text as the YouTube description.
+
+## sdOJwKCNrXw
+00:00 C-Nec - The Beginning
+02:23 Khainz - Getting Lost
+07:40 FUZIGER, Bertolini (BR) - Sabai Sabai
+10:17 Mathame - Lose Yourself
+15:11 U-Jeen, HANN;ES - Insomnia
+19:02 Rafael Cerato, MORGANJ - Slow Down
+23:50 Green Velvet, Layton Giordani - When It Kicks (SCRIPT Remix)
+25:57 Argy, Omiki - DONA
+30:10 Tekzee, Branyod - Venta Paca
+33:51 Riko Dan, Linska - World & Back (feat. Riko Dan)
+37:22 OUT OF MIND - Don't Blink
+40:38 Kylian Lake, NIIDO - Quiero Vivir
+46:09 TOBAK, TNY - I Follow
+48:54 Camden Cox, Layton Giordani - Destiny
+52:43 Solomun, Nina Simone - Take Care Of Business (Solomun Mix)
+57:25 Weska, Kyra Mastro - Nowhere To Hide
+
+## 0McBpjv8y7Q
+00:00 Reflekt, Delline Bass, Cristoph - Need To Feel Loved (Cristoph Remix)
+03:04 Robert Miles, Karl8 & Andrea - Children (Lose Control)
+06:28 Silver Panda, Segev Yehonatan - Feel It Now (Extended Mix)
+12:26 Tiësto - Lay Low (Argy Remix)
+15:50 Argy - Control (Original Mix)
+20:14 Boris Way - The Fall (Extended Mix)
+23:30 SCRIPT - Headshake (Original Mix)
+28:02 Max Styler - I Know You Want To (Extended Mix)
+33:27 Chris Lorenzo - Appetite (Extended Mix)
+36:47 Rafael Cerato, MORGANJ - Slow Down (Extended Mix)
+40:50 Kaskade, CID, Anabel Englund - Vision Blurred (Extended Mix)
+45:18 CERES, Agents Of Time - Baby (Extended Mix)
+48:22 Bipolar Sunshine, Anyma - Love Hurt (Extended Mix)
+53:18 Leena Punks, Rowland Giles - Holding On (Extended Mix)
+56:54 Space Motion, REVOL(ofc) - Infinity (Original Mix)
+
+## fzsXVDaJ9G0
+00:00 Kevin McKay, Kenny Summit, Simon Ellis - Sex On Fire (Extended Mix)
+02:35 CASSIMM - Valerie (Extended Mix)
+07:36 DERON - Rapture (Extended Mix)
+09:38 Backeer, MAXTAGE - 9PM (Original Mix)
+15:50 CamelPhat, Massano, Nu-La - Oblivion (Extended Mix)
+20:32 CI.EL - Ouver² (Extended Mix)
+26:44 Mrak, Braev - All Of The Lights (Original Mix)
+31:57 Bigfett - Love Won't Stop (Original Mix)
+34:12 Future, Swedish House Mafia, Fred again.. - Turn On The Lights Again..
+37:01 Anyma (ofc) - Abyss (Original Mix)
+40:19 Calvin Harris, Clementine Douglas - Blessings (Cassian Remix)
+44:20 Mrak, Braev - The World Is Yours (Extended Mix)
+47:33 DERON, HIDDN - For A Sign (Extended Mix)
+49:35 Sailor & I, ARTBAT - Best Of Me (Original Mix)
+52:15 Ekko, Korolova - Shining (Extended Mix)
+55:10 Rivo, cloves - Forever Till The End (Extended Mix)
+
+## 8eePaLh-cSI
+00:00 Mathame - Love Somebody (Extended Mix)
+02:07 David Guetta & MORTEN feat. John Martin - Impossible (Extended Mix)
+05:33 Devault - Feels Like Us (Extended Mix)
+07:36 Mathame - Koko (Extended Mix)
+11:16 Chris Lake, Gotye, Fisher, Kimbra, Sante Sansone - Somebody (2024)
+14:22 Bruno Bona, Esteban Angel Bona - Sexy Back (Original Mix)
+16:25 TOYZZ - SexyBack (Extended Mix)
+18:27 HILLS (US) - Cry (Just A Little)
+20:38 Baset, Anyma (ofc) - Neverland (From Japan) (Extended Mix)
+23:22 Anyma (ofc), 19.26 - Giza (Extended Mix)
+27:33 Anyma (ofc), HILLS (US) - Dreams (Extended Mix)
+30:59 Biscuits - Crush (Extended Mix)
+35:07 John Summit - crystallized feat. Inéz (Playa Dub)
+38:41 Diana Miro, Cristoph - Echoes (Extended Mix)
+42:53 Carlo Whale, TH;EN, Massano - Touch Me (Extended Mix)
+47:14 CamelPhat, Kölsch - Waste My Time (Original Mix)
+51:46 Cassian, Matt Ryder - A Feeling I Miss (Original Mix)
+56:44 Bicep - Glue (Original Mix)
+
+## SAarBWo2DfY
+0:00:00 Landau, Silver Panda - Take No More (Extended Mix)
+0:04:46 Pretty Pink, Tears & Marble - What Is Love (Extended Mix)
+0:09:48 Anyma (ofc), EJAE - Out Of My Body (Extended Mix)
+0:14:55 Orhan Aydin - In and Out of Love (Original Mix)
+0:17:14 19.26 - All the Time (Original Mix)
+0:20:12 RÜFÜS DU SOL - In the Moment (Adriatique Extended Remix)
+0:27:09 Nathan Nicholson, Massano, Anyma (ofc) - Angel In The Dark (Extended Mix)
+0:31:30 Celeste (FR) - Titanium (Extended Mix)
+0:36:43 Rhodes, CamelPhat, ARTBAT - For a Feeling (Adam Sellouk & Y do I Remix)
+0:40:40 Andrey Exx, TuraniQa, Cole Ley - Show Me Love (Hiwater Remix)
+0:45:59 Justluke - Dance With Me (Extended VIP Mix)
+0:49:37 Joris Voorn, Goodboys - Utopia (Korolova Remix)
+0:52:43 Korolova, Julia Sanina - Higher Calling (Extended Mix)
+0:58:10 JES, Space Motion - Call My Name (Original Mix)
+
+## fGXefdsJCRI
+00:00 Above & Beyond, Malou - Letting Go (Extended Club Mix)
+03:43 Ovadia, Evoxel - Bakari (Extended Mix)
+07:42 Mesto - Caramelle (Extended Mix)
+09:55 Final Request - CUT THE LINE (Extended)
+13:39 Adriatique, Vincent Vossen, Yubik - Never Alone (Extended Mix)
+16:02 Max Styler - You & Me (Extended Mix)
+21:56 TH;EN, SLVR - Gangs (Extended Mix)
+23:59 Mathame, JONOS, Son of Son - Meet Me (Extended Mix)
+26:11 Timelapse - Aeternum (Original Mix)
+28:14 Oliver Heldens - Gecko (Original Mix)
+31:28 Enai, Enzo Gauthier - Maka (Original Mix)
+33:31 ANELOS - Chasing Suns (Original Mix)
+37:11 Mark Tarmonea, Nothing But Love - Escalate (Original Mix)
+39:57 Karry G - No Stress (Extended Mix)
+43:07 Kevin de Vries, Add-us - Entrance (Extended Mix)
+46:52 Equinox, OFFMODE, Sonora (IT) - Taki Taki (Extended)
+49:45 Stylo - Supersonic (Extended Mix)
+52:33 PACS - FAREWELL (Original Mix)
+55:51 Agents Of Time - The Mirage (Original Mix)
+
+## crm4NLRirZE
+00:00 RÜFÜS DU SOL - Belong (Original Mix)
+02:48 Disclosure - You & Me (Rivo Extended Mix)
+05:21 Nora En Pure - Memories (Extended Mix)
+08:12 Anyma (ofc) - After Love (Extended Mix)
+12:18 Joris Voorn - Tomorrow (Sultan + Shepard Remix)
+15:50 Rokston - Senses Of Time (Original Mix)
+18:54 Script, Jem Cook - Tell Me (Extended Mix)
+24:31 AVALAN, Rokston - The Ocean (Extended Mix)
+27:29 ARTBAT, CAY (DE) - In Your Arms (Original Mix)
+33:59 Agents Of Time - Made For Love (Extended Mix)
+37:54 Nathan Nicholson - Angel In The Dark (Extended Mix)
+42:14 LUFS, Aplexo - Faces (Extended Mix)
+47:08 Rivo, Hayden James - We Could Be Love (Rivo & Mark Hoffen Extended Remix)
+52:12 Argy, Magnus, Anyma - Higher Power (Extended Mix)
+56:32 Eben - Hurts (Original Mix)
+
+## V2RoKUpqskw
+00:00 19.26 & MRAK - Overrated (Original Mix)
+03:43 Anyma & Chris Avantgarde - Simulation (Extended Mix)
+07:01 Sama (US) & Serve Cold - Deeplow (Original Mix)
+09:34 JOA (US) - Missing Part of Me (Extended Mix)
+12:22 Goom Gum - I See Your Face (Extended Mix)
+14:55 Gundamea & Korolova feat. Andy Ruddy - Sweet Disposition (Extended Mix)
+17:55 Piero Pirupa & Ben Kim - Smells Like Teen Spirit (Extended Mix)
+20:55 Final Request - Over Control (Extended Mix)
+25:02 KREAM - So Hï (VIP Extended Mix)
+30:55 Adriatique feat. Delhia de France - The Future Is Unknown (Original Mix)
+33:29 David Lindmer & Osxan - Crystallize (Original Mix)
+37:24 Baset - Drift (Original Mix)
+41:15 Westend feat. Hosanna - Drum Death (Extended Mix)
+43:52 Mila Journée & Olivier Giacomotto - Smash It (Extended Mix)
+47:10 Kevin de Vries & Bigfett feat. Frýnn - Crashing Down (Extended Mix)
+51:13 Khainz & MOii - Tell Me Something (Original Mix)
+55:22 TR3NACRIA & Roberto Tropea - At Night (Extended Mix)
+
+## 246Fq7evaHY
+00:00 KREAM - Interstellar (Extended Mix)
+03:33 Paradoks - Cloud 9
+07:07 Kevin de Vries - Nami
+09:53 Cassian - SOS (Extended Mix)
+13:07 Linney - Act Of God (CamelPhat Extended Mix)
+17:02 ARTBAT - Hey Boy Hey Girl (ARTBAT Extended Mix)
+21:09 JOR (ES) - No Games
+24:52 Mathame - Koko (Extended Mix)
+28:04 Enrico Sangiuliano - The Techno Code
+31:38 Danny Avila (ES) - Diamonds (Extended Mix)
+34:54 Mau P - TESLA
+39:38 SCRIPT - WTF
+43:21 Meduza - Freak (feat. Aya Anne)
+47:24 Swedish House - Lioness (Argy Remix)
+50:18 Argy - Chasing Highs
+53:40 Omiki - Gloria
+57:03 Chris Veron - Celestial Power (Extended Mix)
+
+## fX0YsZhk8fc
+0:00:00 TyriqueOrDie, bradeazy - Up Down (Extended Mix)
+0:04:05 Armin van Buuren, JOA (US) - Heavy (Extended Mix)
+0:06:12 David Guetta, John Martin, MORTEN - Impossible (Extended Mix)
+0:09:38 Anto Neo - Turbulence (Extended Mix)
+0:13:09 Avicii - Levels (Instrumental) [TVK Mashup with Turbulence]
+0:15:50 Argy, Omiki - Wind (Original Mix)
+0:18:38 ARTBAT - Afterparty (Original Mix)
+0:22:18 Script, Anyma - In My Mind (Extended Mix)
+0:24:21 JV, Korolova - Keep It Real (Extended Mix)
+0:27:02 Supermode - Tell Me Why (MEDUZA Extended Mix)
+0:31:26 Joa, ARTBAT - The Spot (Original Mix)
+0:34:54 Shakedown, Layton Giordani, Anyma - At Night (Extended Remix)
+0:38:21 Ruback, Vylow - Girl (Original Mix)
+0:41:37 John Summit, Cloves - Focus (Alok Extended Remix)
+0:43:40 Bobby Harvey, James Hype, Sam Harper - Waterfalls (Extended Mix)
+0:47:53 Inez, John Summit - Light Years (Extended Mix)
+0:49:56 Dom Dolla, Daya, Anyma - Dreamin (Anyma Remix)
+0:53:08 MORTEN, Bonn, ARTBAT - Hollow
+0:57:54 RÜFÜS DU SOL - Innerbloom (Original Mix)
+
+## eNKL1SA9VWo
+00:00 BeatItPunk, Melty - Let It Drop Now (Original Mix)
+02:29 Andor Gabriel - Feel Alive (Original Mix)
+06:36 Kevin McKay, Pupa Nas T, Denise Belfon - Work (Eran Hersh & NISS XU Remix)
+10:48 Ape Drums - 222 (Extended Mix)
+14:00 Tom Higham - Can You Feel It (Extended Mix)
+20:06 Settow, Hiding Waves, Inner Mind - Save You (Extended Mix)
+24:15 Kashovski - Bad Man (Original Mix)
+29:15 Berin - Tipsy (Extended Mix)
+35:03 Levi, Future Cartel, Mvriin - BODY (Extended Mix)
+41:49 Liva K - Track With The Organ (Extended Mix)
+46:41 Fahlberg, Arodes - If Your Girl Only Knew (Extended Mix)
+51:56 Ambient Pino - Melodic Techno (Afro House Mix)
+56:54 Karry G - Afterglow (Original Mix)
+
+## eQEbFa5T_4g
+00:00 Aaron Sevilla - Suelta
+03:59 HotLap - Break Out
+06:36 NISS XU - Nidi
+10:38 KIDY - Rhythm of the Night
+15:17 KIDY - Rhythm Is a Dancer
+18:50 RBØR - Wake Me Up
+22:55 RBØR - Day 'n' Night
+26:52 Tayllor - Rise Up
+29:25 RBØR - Unrequited
+35:07 Moeaike - Ulelè
+39:32 OLEXO - Résonance (Extended)
+42:59 Negi - Ginseng
+49:47 Doumea - Ocean Drive
+53:16 MoBlack - Sweet Reminder
+
+## evnge1xMP9o
+0:00 Dusko - Another Love (Original Mix)
+4:00 Diplo, Malou, Yuna, Hugel - Forever (Original Mix)
+7:35 &ME, Rampa, Adam Port, Keinemusik, Chuala - Say What
+12:23 MoBlack, Francis Mercier, Ginton, Rindss - Solda (Tila) (Extended Mix)
+14:58 Adriatique, Bipolar Sunshine - Love's A Game (Extended Mix)
+18:20 Emanuele Esposito, Gianni Romano, Helen Tesfazghi - It's Not Right (&friends Remake)
+22:48 Disclosure, Eliza Doolittle - You & Me (Rivo Extended Mix)
+26:18 ReLight Orchestra, TR3NACRIA - Free (Children in Zanzibar Mix)
+30:12 Brent Faiyaz, &friends, JOSEPH (CH) - Jackie B (Extended Mix)
+33:52 Adam Port, Keinemusik, Stryv, Malachiii - Move
+38:52 Elderbrook, Shimza - Places (Original Mix)
+
+## 6Z3p1R0W0uA
+0:00:00 El Chino Ramos - Mwaki vs Karibu (Original Mix)
+0:03:57 JUNO (DE) - Last Dance (Original Mix)
+0:06:22 Arodes - Too Young (Extended Mix)
+0:10:50 &ME - See You Again (Original Mix)
+0:13:05 Aaron Hibell - Set Me Free (Extended Mix)
+0:17:45 Meloko - If U Ever (Extended Mix)
+0:21:31 Javi Colina - Baiana 2024 (Original Mix)
+0:25:14 Nuevayu - Fire In My House (Extended Mix)
+0:28:34 Maz (BR) - Amanã (Original Mix)
+0:33:29 LAZARE - Muhuuuuu (Extended Mix)
+0:39:10 El Chino Ramos - Postman vs Trabajar P (Original Mix)
+0:42:12 KOFA - Alegria (Original Mix)
+0:46:15 ARYME - Into The Dark (Extended Mix)
+0:50:43 Andrey Exx - All In Get Down (Extended Mix)
+0:54:11 Adam Port - Candyman (Original Mix)
+0:59:07 Gina Jeanz - Take Me (Extended Mix)
+1:04:26 Keinemusik - Cloudy Eyes (Dance To... Mix)
+1:10:20 CamelPhat - Save Me (Extended Mix)
+1:13:58 Sharam - Get Wild (Extended Mix)
+1:18:24 Foals - Late Night (Marten Lou Mix)
+
+## mw2cAyN6SkE
+0:00:00 McFly - Your Voice (Extended Mix)
+0:04:32 JUNO (DE) - Heat (Original Mix)
+0:09:16 RBØR - Fall Back (Original Mix)
+0:14:41 CamelPhat, Marten Lou - Save Me (Ajna & Samm Extended Remix)
+0:18:44 HotLap - Waitin' (Extended Mix)
+0:24:19 No Hopes - Your Voice (Extended Mix)
+0:27:41 Alex Wann - Right (Extended Mix)
+0:30:41 DERON - Babel (Original Mix)
+0:32:44 Arodes - Kidz (Extended Mix)
+0:35:43 Liva K, LUCH - Act A Fool (Extended Mix)
+0:38:17 Cat Dealers, Beowülf - Infinity (Jude & Frank Extended Remix)
+0:40:21 Marten Lou - Your Body (Extended Mix)
+0:44:55 Ewerseen - Keep Trying (Original Mix)
+0:47:28 AMO:RA - Opportunity (Extended Mix)
+0:51:48 Levi - Jump (Extended Mix)
+0:55:33 Mozambo, Antdot - Stay (Original Mix)
+1:00:54 Faros - Feeling You (Original Mix)
+1:04:04 Ultra Naté, Hugel - Free (You Got To Live) (Extended Mix)
+1:08:01 DJZERO - Waiting For Tonight (Extended Mix)
+1:11:45 Jazzy, Adriatique, KILIMANJARO, Samm (BE) - No Bad Vibes (Adriatique & Samm (BE) Extended Remix)
+1:16:46 Andrey Exx, TuraniQa, Cole Ley - Show Me Love (Original Mix)
+
+## yqnIvmH8doI
+00:00 Konfluence - In The Night
+03:28 Jaquet - Make Sense
+08:29 MoBlack, Agoria, Simone Santagati & BLASÈ - You're Not Alone
+12:46 Budai House Clique, Colbora & Hoffmann (HU) - Youtopia
+14:49 Deco (BE) & Florist (BE) - SHHH (Extended Mix)
+19:43 Naarly & Allea - Looking For You
+24:29 Jaquet - Save Me
+27:56 Mole (DE) & LIKA (DE) - Let You Down (Extended Mix)
+31:28 Uminola Gancosa - Fine
+34:38 Mole (DE), Marasi & Jean Philippe - Through Times (Extended Mix)
+36:47 Deco (BE) & MAARVIN - You & Me
+38:49 McFly - Silhouette
+41:08 Lews, Major League DJz, MAPS & Untitled Audio - Moya Wami
+44:22 Jean Philippe, Nosi & Mole (DE) - Time Is Now (Melodic Mix)
+50:16 Fahlberg - Feeling Good
+52:19 Florence + The Machine - Dog Days Are Over (Anton Khabbaz Remix)
+56:09 Choujaa - Can't Slow Down
+
+## NSbayZv4M5g
+00:00 Andrea Oliva - Loud Enough
+02:03 Pole Position - Touch Me (HotLap Remix)
+06:57 Andrea Oliva, Moeaike - I Love You So (Shimza Remix)
+12:59 DECO (BE) - White Lines
+15:20 Alessandro Basile - I Hold You (Extended) [VILLAHANGAR]
+17:22 CamelPhat, RHODES, Samm (BE), Ajna (BE) - Home (Samm & Ajna Remix)
+23:50 A.M.R (DE), Sitze - Replace You
+28:34 Oktave x PÆDE x CVALM - All Your Friends
+31:38 Andrea Oliva - Too Long
+37:07 Axwell - Nothing But Love (Deco (BE) Rework)
+41:19 Mosoo, Deco (BE) - Walls
+44:12 Kanye West - Flashing Lights (Deco (BE), PÆDE Remix)
+46:15 NISS XU, CHUKWUMA, Kasha - Sideways
+49:23 HotLap - Commas
+54:19 Andrea Oliva - Neon Hearts
+56:59 Kaba, Klangkarussell, Will Heard, dela sur - Sonnentanz (KABA & dela sur Extended Remix)
