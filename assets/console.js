@@ -107,7 +107,8 @@
               ready = true;
               if (pending) { var q = pending; pending = null; go(q.m, q.t); }
               setInterval(function () {
-                if (player && player.getCurrentTime && cur && player.getVideoData && player.getVideoData().video_id === cur.id) paint(player.getCurrentTime() || 0);
+                var d = player && player.getVideoData && player.getVideoData();
+                if (d && cur && d.video_id === cur.id && player.getCurrentTime) paint(player.getCurrentTime() || 0);
               }, 500);
             }
           }
