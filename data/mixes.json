@@ -1,121 +1,191 @@
 [
   {
-    "id": "sdOJwKCNrXw", "side": "night", "date": "2026-10-15", "len": 3584,
+    "id": "sdOJwKCNrXw",
+    "side": "night",
+    "date": "2026-10-15",
+    "len": 3584,
     "artists": ["Solomun", "Mathame", "Argy", "Layton Giordani"],
     "title": "Melodic Techno Late Night Mix",
     "desc": "Deeper, darker, later. An hour of melodic techno that keeps pulling you further in. Argy & Omiki, Mathame, Layton Giordani and a Solomun edit of Nina Simone near the end.",
-    "desc_es": "Más profundo, más oscuro, más tarde. Una hora de melodic techno que te va llevando cada vez más adentro. Argy & Omiki, Mathame, Layton Giordani y un edit de Solomun de Nina Simone cerca del final."
+    "desc_es": "Más profundo, más oscuro, más tarde. Una hora de melodic techno que te va llevando cada vez más adentro. Argy & Omiki, Mathame, Layton Giordani y un edit de Solomun de Nina Simone cerca del final.",
+    "moments": [3, 6, 7, 14]
   },
   {
-    "id": "0McBpjv8y7Q", "side": "night", "date": "2026-10-15", "len": 3600,
+    "id": "0McBpjv8y7Q",
+    "side": "night",
+    "date": "2026-10-15",
+    "len": 3600,
     "artists": ["Tiësto", "Argy", "Anyma", "Kaskade"],
     "title": "Melodic Techno & Tech House Mix",
     "desc": "Old school anthems, new school drops. A melodic techno and tech house mix with Robert Miles' Children, Need To Feel Loved and Tiësto's Lay Low reworked, plus Argy, Anyma, Kaskade and Chris Lorenzo.",
-    "desc_es": "Himnos de siempre, drops de ahora. Una sesión de melodic techno y tech house con nuevas versiones de Children de Robert Miles, Need To Feel Loved y Lay Low de Tiësto, además de Argy, Anyma, Kaskade y Chris Lorenzo."
+    "desc_es": "Himnos de siempre, drops de ahora. Una sesión de melodic techno y tech house con nuevas versiones de Children de Robert Miles, Need To Feel Loved y Lay Low de Tiësto, además de Argy, Anyma, Kaskade y Chris Lorenzo.",
+    "moments": [0, 1, 3, 12]
   },
   {
-    "id": "fzsXVDaJ9G0", "side": "night", "date": "2026-10-15", "len": 3599,
+    "id": "fzsXVDaJ9G0",
+    "side": "night",
+    "date": "2026-10-15",
+    "len": 3599,
     "artists": ["Swedish House Mafia", "Fred again..", "Calvin Harris", "Anyma"],
     "title": "Melodic House & Techno Mix",
     "desc": "Songs you know, sounds you don't. A melodic house and techno mix with Sex On Fire, Valerie, All Of The Lights, Turn On The Lights Again and Blessings reworked, plus Anyma, CamelPhat and ARTBAT.",
-    "desc_es": "Canciones que conoces, sonidos que no. Una sesión de melodic house y techno con nuevas versiones de Sex On Fire, Valerie, All Of The Lights, Turn On The Lights Again y Blessings, además de Anyma, CamelPhat y ARTBAT."
+    "desc_es": "Canciones que conoces, sonidos que no. Una sesión de melodic house y techno con nuevas versiones de Sex On Fire, Valerie, All Of The Lights, Turn On The Lights Again y Blessings, además de Anyma, CamelPhat y ARTBAT.",
+    "moments": [0, 6, 8, 10]
   },
   {
-    "id": "8eePaLh-cSI", "side": "night", "date": "2026-10-15", "len": 3599,
+    "id": "8eePaLh-cSI",
+    "side": "night",
+    "date": "2026-10-15",
+    "len": 3599,
     "artists": ["Anyma", "Mathame", "David Guetta", "John Summit"],
     "title": "Melodic House & Techno Mix",
     "desc": "Not your usual melodic techno. A melodic house and techno mix with SexyBack and Somebody That I Used to Know reworked, Anyma, Mathame and CamelPhat, closing with Bicep's Glue.",
-    "desc_es": "No es el melodic techno de siempre. Una sesión de melodic house y techno con nuevas versiones de SexyBack y Somebody That I Used to Know, Anyma, Mathame y CamelPhat, y Glue de Bicep para cerrar."
+    "desc_es": "No es el melodic techno de siempre. Una sesión de melodic house y techno con nuevas versiones de SexyBack y Somebody That I Used to Know, Anyma, Mathame y CamelPhat, y Glue de Bicep para cerrar.",
+    "moments": [4, 6, 7, 17]
   },
   {
-    "id": "SAarBWo2DfY", "side": "night", "date": "2026-10-15", "len": 3757,
+    "id": "SAarBWo2DfY",
+    "side": "night",
+    "date": "2026-10-15",
+    "len": 3757,
     "artists": ["RÜFÜS DU SOL", "Adriatique", "Anyma", "CamelPhat"],
     "title": "Classics in Melodic House & Techno",
     "desc": "Melodic house and techno full of reworked classics: Titanium, In and Out of Love, RÜFÜS DU SOL's In the Moment (Adriatique Remix), What Is Love and Show Me Love.",
-    "desc_es": "Melodic house y techno lleno de clásicos en nuevas versiones: Titanium, In and Out of Love, In the Moment de RÜFÜS DU SOL (Adriatique Remix), What Is Love y Show Me Love."
+    "desc_es": "Melodic house y techno lleno de clásicos en nuevas versiones: Titanium, In and Out of Love, In the Moment de RÜFÜS DU SOL (Adriatique Remix), What Is Love y Show Me Love.",
+    "moments": [3, 5, 7, 9]
   },
   {
-    "id": "fGXefdsJCRI", "side": "night", "date": "2026-10-06", "len": 3600,
+    "id": "fGXefdsJCRI",
+    "side": "night",
+    "date": "2026-10-06",
+    "len": 3600,
     "artists": ["Mathame", "Adriatique", "Kevin de Vries", "Max Styler"],
     "title": "Melodic Techno Party Mix",
     "desc": "High energy melodic techno party mix. Full power from the first drop, with Above & Beyond, Adriatique, Mathame, Oliver Heldens and Kevin de Vries.",
-    "desc_es": "Melodic techno de fiesta y con mucha energía. A tope desde el primer drop, con Above & Beyond, Adriatique, Mathame, Oliver Heldens y Kevin de Vries."
+    "desc_es": "Melodic techno de fiesta y con mucha energía. A tope desde el primer drop, con Above & Beyond, Adriatique, Mathame, Oliver Heldens y Kevin de Vries.",
+    "moments": [0, 4, 9, 14]
   },
   {
-    "id": "crm4NLRirZE", "side": "night", "date": "2026-10-06", "len": 3602,
+    "id": "crm4NLRirZE",
+    "side": "night",
+    "date": "2026-10-06",
+    "len": 3602,
     "artists": ["RÜFÜS DU SOL", "Anyma", "ARTBAT", "Nora En Pure"],
     "title": "Melodic House & Techno Mix",
     "desc": "Melodic house and techno, from RÜFÜS DU SOL's Belong to Anyma's After Love, ARTBAT's In Your Arms and Argy & Anyma's Higher Power.",
-    "desc_es": "Melodic house y techno, de Belong de RÜFÜS DU SOL a After Love de Anyma, In Your Arms de ARTBAT y Higher Power de Argy y Anyma."
+    "desc_es": "Melodic house y techno, de Belong de RÜFÜS DU SOL a After Love de Anyma, In Your Arms de ARTBAT y Higher Power de Argy y Anyma.",
+    "moments": [0, 3, 8, 13]
   },
   {
-    "id": "V2RoKUpqskw", "side": "night", "date": "2026-10-06", "len": 3570,
+    "id": "V2RoKUpqskw",
+    "side": "night",
+    "date": "2026-10-06",
+    "len": 3570,
     "artists": ["Anyma", "Adriatique", "Kevin de Vries", "MRAK"],
     "title": "Melodic Techno Peak Time Mix",
     "desc": "Melodic techno and progressive house, with Anyma's Simulation, Adriatique's The Future Is Unknown, Kevin de Vries and a melodic take on Smells Like Teen Spirit.",
-    "desc_es": "Melodic techno y progressive house, con Simulation de Anyma, The Future Is Unknown de Adriatique, Kevin de Vries y una versión melódica de Smells Like Teen Spirit."
+    "desc_es": "Melodic techno y progressive house, con Simulation de Anyma, The Future Is Unknown de Adriatique, Kevin de Vries y una versión melódica de Smells Like Teen Spirit.",
+    "moments": [1, 5, 6, 9]
   },
   {
-    "id": "246Fq7evaHY", "side": "night", "date": "2026-10-06", "len": 3591,
+    "id": "246Fq7evaHY",
+    "side": "night",
+    "date": "2026-10-06",
+    "len": 3591,
     "artists": ["Cassian", "ARTBAT", "Mathame", "Mau P"],
     "title": "Melodic House & Techno Club Mix",
     "desc": "A peak time journey through melodic house and techno. From the first notes of Interstellar to Celestial Power, with ARTBAT's take on Hey Boy Hey Girl, Mau P's Tesla, Enrico Sangiuliano's The Techno Code and Argy's remix of Lioness.",
-    "desc_es": "Un viaje de peak time por el melodic house y el techno. De las primeras notas de Interstellar a Celestial Power, con la versión de ARTBAT de Hey Boy Hey Girl, Tesla de Mau P, The Techno Code de Enrico Sangiuliano y el remix de Argy de Lioness."
+    "desc_es": "Un viaje de peak time por el melodic house y el techno. De las primeras notas de Interstellar a Celestial Power, con la versión de ARTBAT de Hey Boy Hey Girl, Tesla de Mau P, The Techno Code de Enrico Sangiuliano y el remix de Argy de Lioness.",
+    "moments": [0, 5, 10, 13]
   },
   {
-    "id": "fX0YsZhk8fc", "side": "night", "best": true, "date": "2026-10-06", "len": 3707,
+    "id": "fX0YsZhk8fc",
+    "side": "night",
+    "best": true,
+    "date": "2026-10-06",
+    "len": 3707,
     "artists": ["Argy", "ARTBAT", "Anyma", "John Summit"],
     "title": "Melodic Techno & Progressive Mix",
     "desc": "A journey through melodic techno and progressive. Peak-time energy, driving drops and hypnotic melodies, with an Avicii Levels x Turbulence mashup and an emotional close with RÜFÜS DU SOL's Innerbloom.",
-    "desc_es": "Un viaje por el melodic techno y el progressive. Energía de peak time, drops con fuerza y melodías hipnóticas, con un mashup de Levels de Avicii y Turbulence y un cierre emotivo con Innerbloom de RÜFÜS DU SOL."
+    "desc_es": "Un viaje por el melodic techno y el progressive. Energía de peak time, drops con fuerza y melodías hipnóticas, con un mashup de Levels de Avicii y Turbulence y un cierre emotivo con Innerbloom de RÜFÜS DU SOL.",
+    "moments": [2, 4, 9, 18]
   },
   {
-    "id": "NSbayZv4M5g", "side": "sun", "best": true, "date": "2026-10-05", "len": 3599,
+    "id": "NSbayZv4M5g",
+    "side": "sun",
+    "best": true,
+    "date": "2026-10-05",
+    "len": 3599,
     "artists": ["Andrea Oliva", "CamelPhat", "HotLap", "DECO"],
     "title": "Afro House Beach Club Sunset Mix",
     "desc": "Afro house and melodic house. Groovy, driving and made for the dancefloor, with Andrea Oliva, DECO, HotLap and reworks of Axwell's Nothing But Love, Kanye West's Flashing Lights and Klangkarussell's Sonnentanz to close.",
-    "desc_es": "Afro house y melodic house. Con groove, con fuerza y hecho para la pista, con Andrea Oliva, DECO, HotLap y nuevas versiones de Nothing But Love de Axwell, Flashing Lights de Kanye West y Sonnentanz de Klangkarussell para cerrar."
+    "desc_es": "Afro house y melodic house. Con groove, con fuerza y hecho para la pista, con Andrea Oliva, DECO, HotLap y nuevas versiones de Nothing But Love de Axwell, Flashing Lights de Kanye West y Sonnentanz de Klangkarussell para cerrar.",
+    "moments": [5, 9, 11, 15]
   },
   {
-    "id": "evnge1xMP9o", "side": "sun", "date": "2026-10-05", "len": 2527,
+    "id": "evnge1xMP9o",
+    "side": "sun",
+    "date": "2026-10-05",
+    "len": 2527,
     "artists": ["Keinemusik", "Adam Port", "Hugel", "Dusko"],
     "title": "Afro House Sunset Mix",
     "desc": "Smooth afro house grooves with melodic house touches, at 120-123 BPM. Made for golden hour, when rhythm and light move together.",
-    "desc_es": "Afro house suave con toques de melodic house, a 120-123 BPM. Hecho para la hora dorada, cuando el ritmo y la luz se mueven a la vez."
+    "desc_es": "Afro house suave con toques de melodic house, a 120-123 BPM. Hecho para la hora dorada, cuando el ritmo y la luz se mueven a la vez.",
+    "moments": [2, 4, 6, 9]
   },
   {
-    "id": "yqnIvmH8doI", "side": "sun", "date": "2026-10-05", "len": 3562,
+    "id": "yqnIvmH8doI",
+    "side": "sun",
+    "date": "2026-10-05",
+    "len": 3562,
     "artists": ["MoBlack", "Jaquet", "Deco", "Fahlberg"],
     "title": "Deep Afro House & Melodic House Mix",
     "desc": "Deep afro house and melodic house. Warm sunset grooves, organic rhythms and melodic moments, with MoBlack & Agoria, Deco, Mole and a Florence + the Machine rework near the end.",
-    "desc_es": "Deep afro house y melodic house. Grooves cálidos de atardecer, ritmos orgánicos y momentos melódicos, con MoBlack y Agoria, Deco, Mole y una nueva versión de Florence + the Machine cerca del final."
+    "desc_es": "Deep afro house y melodic house. Grooves cálidos de atardecer, ritmos orgánicos y momentos melódicos, con MoBlack y Agoria, Deco, Mole y una nueva versión de Florence + the Machine cerca del final.",
+    "moments": [2, 4, 12, 15]
   },
   {
-    "id": "6Z3p1R0W0uA", "side": "sun", "date": "2026-10-05", "len": 4988,
+    "id": "6Z3p1R0W0uA",
+    "side": "sun",
+    "date": "2026-10-05",
+    "len": 4988,
     "artists": ["Keinemusik", "Arodes", "Juno"],
     "title": "Sunset to Late Night Afro House Mix",
     "desc": "A journey through afro house and the softer side of melodic house and techno. Tribal grooves and warm sunset rhythms that build into deep melodic late-night moments.",
-    "desc_es": "Un viaje por el afro house y el lado más suave del melodic house y el techno. Grooves tribales y ritmos cálidos de atardecer que crecen hacia momentos melódicos y profundos de madrugada."
+    "desc_es": "Un viaje por el afro house y el lado más suave del melodic house y el techno. Grooves tribales y ritmos cálidos de atardecer que crecen hacia momentos melódicos y profundos de madrugada.",
+    "moments": [3, 14, 16, 19]
   },
   {
-    "id": "mw2cAyN6SkE", "side": "sun", "date": "2026-10-05", "len": 5039,
+    "id": "mw2cAyN6SkE",
+    "side": "sun",
+    "date": "2026-10-05",
+    "len": 5039,
     "artists": ["Marten Lou", "Arodes", "HotLap", "Liva K"],
     "title": "Afro House & Afro Tech Mix",
     "desc": "Afro house and afro tech. A Sunday beach club party set that moves from melodic afro grooves to harder tech-driven energy.",
-    "desc_es": "Afro house y afro tech. Una sesión de fiesta de domingo en el beach club que va de grooves afro melódicos a una energía más dura y más tech."
+    "desc_es": "Afro house y afro tech. Una sesión de fiesta de domingo en el beach club que va de grooves afro melódicos a una energía más dura y más tech.",
+    "moments": [3, 17, 19, 20]
   },
   {
-    "id": "eNKL1SA9VWo", "side": "sun", "date": "2026-10-05", "len": 3598,
+    "id": "eNKL1SA9VWo",
+    "side": "sun",
+    "date": "2026-10-05",
+    "len": 3598,
     "artists": ["Ape Drums", "Settow", "Future Cartel", "Liva K"],
     "title": "Afro House x Melodic Techno Mix",
     "desc": "Deep afro house meets melodic techno. Hypnotic grooves, driving percussion and dark melodic moments for late nights.",
-    "desc_es": "El afro house profundo se cruza con el melodic techno. Grooves hipnóticos, percusión con fuerza y momentos melódicos oscuros para la madrugada."
+    "desc_es": "El afro house profundo se cruza con el melodic techno. Grooves hipnóticos, percusión con fuerza y momentos melódicos oscuros para la madrugada.",
+    "moments": [2, 3, 8, 10]
   },
   {
-    "id": "eQEbFa5T_4g", "side": "sun", "date": "2026-10-05", "len": 3553,
+    "id": "eQEbFa5T_4g",
+    "side": "sun",
+    "date": "2026-10-05",
+    "len": 3553,
     "artists": ["MoBlack", "HotLap", "KIDY", "RBØR"],
     "title": "Afro House Classics Remixed",
     "desc": "Afro house versions of the classics you know. Corona's Rhythm of the Night, Snap!'s Rhythm Is a Dancer, Avicii's Wake Me Up and Kid Cudi's Day 'n' Nite, all rebuilt with afro grooves and big energy.",
-    "desc_es": "Versiones afro house de los clásicos que conoces. Rhythm of the Night de Corona, Rhythm Is a Dancer de Snap!, Wake Me Up de Avicii y Day 'n' Nite de Kid Cudi, reconstruidos con grooves afro y mucha energía."
+    "desc_es": "Versiones afro house de los clásicos que conoces. Rhythm of the Night de Corona, Rhythm Is a Dancer de Snap!, Wake Me Up de Avicii y Day 'n' Nite de Kid Cudi, reconstruidos con grooves afro y mucha energía.",
+    "moments": [3, 4, 5, 6]
   }
 ]

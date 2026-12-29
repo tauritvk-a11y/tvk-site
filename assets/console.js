@@ -145,6 +145,14 @@
   line.addEventListener("mouseover", function (e) { var b = e.target.closest("[data-i]"); if (b) { hover = +b.dataset.i; showNow(hover, L.jump + " " + fmt(cur.tracks[hover][0])); } });
   line.addEventListener("mouseleave", function () { hover = -1; if (idx >= 0) showNow(idx, live ? L.now : L.first); });
 
+  document.addEventListener("click", function (e) {
+    var j = e.target.closest("[data-jump]"); if (!j) return;
+    e.preventDefault();
+    play(cur, +j.dataset.jump);
+    root.scrollIntoView({ behavior: "smooth", block: "start" });
+    track("Moment jump", { mix: label(cur) });
+  });
+
   if (shelf) {
     shelf.addEventListener("click", function (e) {
       var c = e.target.closest(".cx-card"); if (!c || e.metaKey || e.ctrlKey) return;
