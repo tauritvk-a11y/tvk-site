@@ -251,7 +251,6 @@ def parts():
     return dict(
         style=re.search(r"<style>(.*?)</style>", h, re.S).group(1),
         sprite=g(r"<svg width=\"0\".*?</svg>", body),
-        nav={"en": g(r'<nav class="nav">.*?</nav>'), "es": g(r'<nav class="nav">.*?</nav>', es)},
         footer={"en": g(r"<footer>.*?</footer>"), "es": g(r"<footer>.*?</footer>", es)},
         icons=g(r'<link rel="icon".*?apple-touch-icon\.png">'),
         fonts=g(r'<link rel="preconnect" href="https://fonts\.googleapis\.com">.*?rel="stylesheet">'),
@@ -347,8 +346,9 @@ def build_mix(m, mixes, lang, P):
     j = same.index(m)
     rel = [same[(j + k) % len(same)] for k in range(1, 5)]
     pv, nx = mixes[i - 1], mixes[(i + 1) % len(mixes)]
-    opening = t["open"].format(t1=tr[0][2], a1=tr[0][1], t2=tr[-1][2], a2=tr[-1][1])
-    fit = t["fit"][m["side"]][j % 3]
+    short = lambda a: ", ".join(a.split(", ")[:2])
+    opening = t["open"].format(t1=tr[0][2], a1=short(tr[0][1]), t2=tr[-1][2], a2=short(tr[-1][1]))
+    fit = m["fit_es"] if lang == "es" else m["fit"]
     moments = "".join(f'<li><button data-jump="{tr[k][0]}"><time>{fmt(tr[k][0])}</time><span>{e(tr[k][2])}<em>{e(tr[k][1])}</em></span><i></i></button></li>' for k in m["moments"])
     al = artists_of(m)
     art_h = (t["art_h"] if 3300 <= m["len"] <= 3900 else t["art_h2"]).format(n=len(al))
@@ -366,7 +366,7 @@ def build_mix(m, mixes, lang, P):
 {console(m, lang, page_link=False)}
 </div>
 <section><div class="wrap mx-two">
-<div class="mx-about"><p class="label">{t["about_l"]}</p><h2>{t["about_h"]}</h2><p>{e(desc)}</p><p>{e(opening)} {e(fit)}</p></div>
+<div class="mx-about"><p class="label">{t["about_l"]}</p><h2>{t["about_h"]}</h2><p>{e(desc)}</p><p>{e(fit)} {e(opening)}</p></div>
 <div><p class="label">{t["mo_l"]}</p><h2>{t["mo_h"]}</h2><ol class="mx-mo">{moments}</ol></div>
 </div></section>
 <section class="alt"><div class="wrap">
